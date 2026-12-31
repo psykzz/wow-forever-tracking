@@ -5,9 +5,9 @@
 **Track what you want - not the toggle.**
 
 Forever Tracking remembers your active **Find Herbs**, **Find Minerals**,
-Dwarven **Find Treasure**, or Hunter tracking choice and brings it back after a
-login, UI reload, zone change, or resurrection. Turn tracking off whenever you
-like; it stays off until you select a supported tracking ability again.
+Dwarven **Find Treasure**, Hunter/Druid tracking choice and brings it back after
+a login, UI reload, zone change, or resurrection. Turn tracking off whenever
+you like; it stays off until you select a supported tracking ability again.
 
 ## Features
 
